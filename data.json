@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-17T01:54:13+00:00",
+  "generated_at": "2026-12-18T00:56:56+00:00",
   "tickers": [
     {
       "ticker": "SOXL",
       "strategy": "infinite",
       "cycle": 2,
-      "T": 9.75,
+      "T": 7.3125,
       "divisions": 20,
-      "progress_pct": 48.8,
-      "star_pct": 0.5,
+      "progress_pct": 36.6,
+      "star_pct": 5.38,
       "halted": false,
       "mode": "normal",
       "daily": [
@@ -319,6 +319,10 @@
         {
           "d": "2026-12-16",
           "nav_pct": -1.51
+        },
+        {
+          "d": "2026-12-17",
+          "nav_pct": 9.09
         }
       ],
       "history": [
@@ -328,8 +332,8 @@
           "profit_pct": 2.66
         }
       ],
-      "price_vs_avg_pct": -6.5,
-      "star_price_gap_pct": 7.48
+      "price_vs_avg_pct": 17.27,
+      "star_price_gap_pct": -10.13
     },
     {
       "ticker": "TQQQ",
@@ -649,11 +653,15 @@
         {
           "d": "2026-12-16",
           "nav_pct": -10.0
+        },
+        {
+          "d": "2026-12-17",
+          "nav_pct": -3.33
         }
       ],
       "history": [],
-      "price_vs_avg_pct": -19.98,
-      "star_price_gap_pct": 17.98
+      "price_vs_avg_pct": -9.31,
+      "star_price_gap_pct": 4.1
     }
   ]
 }
