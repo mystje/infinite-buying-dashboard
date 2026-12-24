@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-23T01:39:17+00:00",
+  "generated_at": "2026-12-24T01:45:42+00:00",
   "tickers": [
     {
       "ticker": "SOXL",
       "strategy": "infinite",
       "cycle": 3,
-      "T": 1.0,
+      "T": 1.5,
       "divisions": 20,
-      "progress_pct": 5.0,
-      "star_pct": 18.0,
+      "progress_pct": 7.5,
+      "star_pct": 17.0,
       "halted": false,
       "mode": "normal",
       "daily": [
@@ -335,6 +335,10 @@
         {
           "d": "2026-12-22",
           "nav_pct": 0.0
+        },
+        {
+          "d": "2026-12-23",
+          "nav_pct": 0.25
         }
       ],
       "history": [
@@ -349,17 +353,17 @@
           "profit_pct": 9.51
         }
       ],
-      "price_vs_avg_pct": 0.0,
-      "star_price_gap_pct": 18.01
+      "price_vs_avg_pct": 3.55,
+      "star_price_gap_pct": 12.98
     },
     {
       "ticker": "TQQQ",
       "strategy": "infinite",
       "cycle": 1,
-      "T": 22.5875,
+      "T": 23.5875,
       "divisions": 40,
-      "progress_pct": 56.5,
-      "star_pct": -1.94,
+      "progress_pct": 59.0,
+      "star_pct": -2.69,
       "halted": false,
       "mode": "normal",
       "daily": [
@@ -686,11 +690,15 @@
         {
           "d": "2026-12-22",
           "nav_pct": -2.32
+        },
+        {
+          "d": "2026-12-23",
+          "nav_pct": -0.8
         }
       ],
       "history": [],
-      "price_vs_avg_pct": -7.66,
-      "star_price_gap_pct": 6.2
+      "price_vs_avg_pct": -4.53,
+      "star_price_gap_pct": 1.92
     }
   ]
 }
